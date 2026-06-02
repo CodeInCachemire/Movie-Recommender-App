@@ -1,0 +1,139 @@
+.about {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 3rem 4rem;
+    background-color: #000000;
+    border: none;
+    border-radius: 0;
+    color: #e6edf3;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.about h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #30363d;
+    margin-bottom: 1rem;
+    color: #e6edf3;
+}
+
+.about h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid #30363d;
+    margin: 1.5rem 0 1rem;
+    color: #e6edf3;
+}
+
+.about h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 1.2rem 0 0.75rem;
+    color: #e6edf3;
+}
+
+.about h4, .about h5, .about h6 {
+    font-weight: 600;
+    margin: 1rem 0 0.5rem;
+    color: #e6edf3;
+}
+
+.about p {
+    margin-bottom: 1rem;
+    color: #e6edf3;
+}
+
+.about a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+.about a:hover {
+    text-decoration: underline;
+}
+
+.about ul, .about ol {
+    padding-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+.about li {
+    margin-bottom: 0.25rem;
+    color: #e6edf3;
+}
+
+.about code {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    padding: 0.2em 0.4em;
+    border-radius: 6px;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 85%;
+    color: #e6edf3;
+}
+
+.about pre {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+    margin-bottom: 1rem;
+}
+
+.about pre code {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 85%;
+    color: #e6edf3;
+}
+
+.about blockquote {
+    border-left: 4px solid #3d444d;
+    padding: 0 1rem;
+    margin: 0 0 1rem;
+    color: #9198a1;
+}
+
+.about table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    display: block;
+    overflow-x: auto;
+}
+
+.about table th {
+    background-color: #161b22;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border: 1px solid #30363d;
+    color: #e6edf3;
+}
+
+.about table td {
+    padding: 0.5rem 1rem;
+    border: 1px solid #30363d;
+    color: #e6edf3;
+}
+
+.about table tr:nth-child(even) {
+    background-color: #161b22;
+}
+
+.about hr {
+    border: none;
+    border-top: 1px solid #30363d;
+    margin: 1.5rem 0;
+}
+
+.about img {
+    max-width: 100%;
+    border-radius: 6px;
+}
