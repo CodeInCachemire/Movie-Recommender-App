@@ -3,7 +3,7 @@
 A group-based movie recommendation app designed to solve a very real problem: friends arguing over which horror movie to watch next.
 
 This app helps a group keep track of movies they have already seen and recommends only films that **nobody in the group has watched yet**. The goal is to make movie nights easier, fairer, and much less chaotic.
-
+<img width="1892" height="905" alt="image" src="https://github.com/user-attachments/assets/88d336a0-4cd5-4f4e-a769-4c3a09f9e6e9" />
 ## Overview
 
 The Movie Recommender App is being built for friend groups who love movies, especially horror films, but constantly run into the same issue: everyone has seen different things.
@@ -156,4 +156,4 @@ GET /groups/{group_id}/watched
 
 POST /groups/{group_id}/recommendations
 POST /groups/{group_id}/recommendations/{movie_id}/reject
-<img width="1892" height="905" alt="image" src="https://github.com/user-attachments/assets/88d336a0-4cd5-4f4e-a769-4c3a09f9e6e9" />
+
